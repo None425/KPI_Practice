@@ -5,7 +5,7 @@
 ## 프로젝트 소개
 - 목적: SQL을 활용한 데이터 추출, 집계, KPI 계산 및 비즈니스 분석 역량 향상  
 - 진행 방식: ChatGPT를 통해 분석 과제를 구성하고, MySQL로 직접 쿼리를 작성하여 결과를 확인하고 해석    
-- 사용 도구: Chat GPT, MySQL, PowerBI, Tableau  
+- 사용 도구: Chat GPT, MySQL Workbench 8.0, PowerBI, Tableau Public 
 ### 데이터셋: Online Retail II
 - 출처: UCI Machine Learning Repository
 - 링크: https://archive.ics.uci.edu/dataset/502/online+retail+ii
@@ -28,7 +28,8 @@
 ## 5. 취소 거래 및 데이터 품질 분석  
 [취소 거래 및 데이터 품질 분석](./5.Cancellation_Data_Quality_Analysis/Cancellation_Data_Quality_Analysis.md)  
 ## 6. 경영진 보고용 KPI 리포트  
-[KPI 대시보드](https://public.tableau.com/app/profile/.66022123/viz/KPI_Practice_17957613807800/KPI?publish=yes)
+[KPI 대시보드 URL](https://public.tableau.com/app/profile/.66022123/viz/KPI_Practice_17957613807800/KPI?publish=yes)  
+[KPI 대시보드.twbx](./6.KPI_Dashboard/KPI_Practice.twbx)
 
 ## 분석 결과 요약
 ### 1. 전체 매출 현황
